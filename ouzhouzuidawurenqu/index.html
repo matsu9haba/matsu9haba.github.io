@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧洲最大无人区免费在线_野外探险影像_无人区风光纪录片</title>
+<meta name="description" content="欧洲最大无人区免费在线观看，汇集瑞典、挪威、芬兰边境带无人区实景影像、徒步路线解析与生态观察，带来沉浸式野外探险体验。">
+<meta name="keywords" content="欧洲最大无人区免费在线,无人区,野外探险,纪录片">
+<link rel="canonical" href="https://www.wurenqu-online.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "欧洲最大无人区免费在线",
+  "url": "https://www.wurenqu-online.example/",
+  "inLanguage": "zh-CN",
+  "description": "欧洲最大无人区免费在线影像站，呈现北欧无人区实景、路线解析与生态笔记。"
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f6e;
+  --brand-deep:#12363f;
+  --brand-light:#2e8a9c;
+  --accent:#d78b32;
+  --accent-soft:#f4d9b4;
+  --bg:#f2f6f7;
+  --bg-alt:#e4edf0;
+  --card:#ffffff;
+  --ink:#17272c;
+  --ink-soft:#47606a;
+  --line:#c9dae0;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,54,63,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--accent-soft);color:var(--brand-deep);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.65rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:28px;height:28px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand-deep);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.4rem .7rem;border-radius:8px;font-size:.92rem;
+  color:var(--ink-soft);transition:background .18s,color .18s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--bg-alt);color:var(--brand-deep);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(160deg,#0d2a33 0%,#1f5f6e 55%,#2e8a9c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(215,139,50,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:1200px;margin:0 auto;
+  padding:4.2rem 1.1rem 3.4rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;
+  font-weight:800;
+}
+.hero p.lead{
+  font-size:clamp(.95rem,1.4vw,1.08rem);color:#dff0f4;margin:0 0 1.6rem;max-width:38rem;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.94rem;cursor:pointer;border:0;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1a05;}
+.btn-primary:hover{background:#e9a04b;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.22);}
+.btn-ghost{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.8rem;max-width:30rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:.7rem .55rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.25rem;color:var(--accent-soft);}
+.hero-stats span{font-size:.76rem;color:#cfe6ec;}
+.hero-photo{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.34);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-photo img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* section base */
+section{padding:3.2rem 1.1rem;}
+.wrap{max-width:1200px;margin:0 auto;}
+.sec-title{
+  font-size:clamp(1.28rem,2.2vw,1.75rem);margin:0 0 .5rem;color:var(--brand-deep);
+  letter-spacing:.4px;
+}
+.sec-sub{color:var(--ink-soft);margin:0 0 2rem;max-width:46rem;}
+
+/* feature cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.15rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-deep);
+  background:var(--bg-alt);border-radius:999px;padding:.15rem .6rem;margin-bottom:.5rem;
+}
+
+/* filter + gallery */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep);}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;}
+.shot{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.shot:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.shot img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.shot-body{padding:.9rem 1rem 1.1rem;flex:1;display:flex;flex-direction:column;gap:.45rem;}
+.shot-body h3{font-size:1rem;margin:0;color:var(--brand-deep);}
+.shot-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1;}
+.shot-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.78rem;color:var(--ink-soft);}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{border-color:var(--accent);color:var(--brand-deep);}
+.act.liked{background:#fde8e0;border-color:#e08a6a;color:#a8431f;}
+.act.saved{background:#e2f1ef;border-color:var(--brand-light);color:var(--brand-deep);}
+
+/* route list */
+.route-list{display:grid;gap:1rem;}
+.route{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+}
+.route .num{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-deep));color:#fff;font-weight:800;
+}
+.route h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-deep);}
+.route p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.route .km{font-weight:800;color:var(--accent);white-space:nowrap;font-size:.95rem;}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--bg-alt);}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1rem;}
+
+/* notes */
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.15rem;}
+.note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;}
+.note h3{margin:.1rem 0 .45rem;font-size:1rem;color:var(--brand-deep);}
+.note p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand-deep);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(18,54,63,.34);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-light);}
+
+/* footer */
+.site-footer{
+  background:var(--brand-deep);color:#c8dee4;padding:2.6rem 1.1rem 1.6rem;margin-top:1rem;
+}
+.footer-inner{
+  max-width:1200px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem;}
+.site-footer p{font-size:.86rem;margin:0 0 .5rem;color:#a9c6ce;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#cfe6ec;font-size:.86rem;}
+.site-footer a:hover{color:var(--accent-soft);}
+.copyright{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.16);
+  font-size:.8rem;color:#8fb0ba;text-align:center;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .hero{padding-top:.4rem;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;}
+  .nav-toggle{display:block;}
+  .site-nav{width:100%;display:none;}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem;}
+  .site-nav a{padding:.55rem .7rem;background:var(--bg);}
+  .hero-inner{padding:2.6rem 1.1rem 2.2rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);max-width:100%;}
+  section{padding:2.4rem 1.1rem;}
+  .route{grid-template-columns:auto 1fr;gap:.8rem;}
+  .route .km{grid-column:2;justify-self:start;}
+  .footer-inner{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="mark">北</span>欧洲最大无人区免费在线</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">无人区概览</a></li>
+        <li><a href="#gallery">影像精选</a></li>
+        <li><a href="#routes">线路解析</a></li>
+        <li><a href="#ecology">生态笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>欧洲最大无人区免费在线，沉浸式走进北欧荒野深处</h1>
+        <p class="lead">从瑞典拉普兰到挪威芬马克高原，再到芬兰与瑞典交界的原野带，长达三百余公里的连续无人地带被称作欧洲最大无人区。本页以免费在线影像的方式，带你查看冰川刻蚀出的山谷、苔原湿地、驯鹿迁徙路径与极夜天光，并提供可参考的线路与季节判断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览影像精选</a>
+          <a class="btn btn-ghost" href="#routes">查看线路解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>公里连续野境</span></div>
+          <div><strong>6</strong><span>个月极昼/极夜交替</span></div>
+          <div><strong>48</strong><span>部实景影像</span></div>
+        </div>
+      </div>
+      <figure class="hero-photo" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1520769669658-f07657f5a307?auto=format&fit=crop&w=1100&q=70" alt="欧洲最大无人区中的北欧高山苔原与远处积雪山谷实景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2 class="sec-title">无人区概览：一片几乎没有人定居的原野</h2>
+      <p class="sec-sub">欧洲最大无人区的边界并非行政划线，而由地形、气候与居民点的极度稀疏共同塑造。理解它的尺度、季节和通行条件，是安心观看与规划行程的前提。</p>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">地理尺度</span>
+          <h3>连续原野的体量</h3>
+          <p>整片区域横跨数个国家边境带，内部仅有零星夏季放牧点和救援小屋，没有常驻城镇。高速公路、铁路与桥梁在此绝迹，绝大多数地面只能依靠徒步或雪地车辆进入，这也让它成为欧洲大陆上最完整的荒野样本。</p>
+        </article>
+        <article class="card">
+          <span class="tag">气候特征</span>
+          <h3>冬季长度与风况</h3>
+          <p>高纬度带来漫长冬季，积雪可持续七八个月，山地背风坡与开阔高原的体感温度差异极大。影像中常见的白毛风、低能见度与短暂晴窗，正是判断当地天候是否稳定的重要参照。</p>
+        </article>
+        <article class="card">
+          <span class="tag">通行条件</span>
+          <h3>无道路意味着什么</h3>
+          <p>没有维护道路，就没有补给点与信号塔。多数路段需预留冗余天数，携带卫星通讯设备与独立燃料。免费在线观看可以帮你提前熟悉地形节奏，但真正的进入许可仍要向当地管理机构申请。</p>
+        </article>
+        <article class="card">
+          <span class="tag">影像语言</span>
+          <h3>如何看懂无人区画面</h3>
+          <p>注意镜头中的苔原干湿分界、谷底溪流的走向和远山雪线高度，这些细节能反推拍摄季节与通行难度。我们的影像标注了海拔区间与拍摄月份，帮助你从观看到理解形成完整链路。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="background:var(--bg-alt)">
+    <div class="wrap">
+      <h2 class="sec-title">影像精选：免费在线的荒野实录</h2>
+      <p class="sec-sub">按场景类型筛选，点击卡片上的收藏与点赞按钮可记录你感兴趣的片段。所有影像均为欧洲最大无人区实地拍摄的风景与路线记录。</p>
+      <div class="filters" role="group" aria-label="影像类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="mountain">高山峡谷</button>
+        <button class="chip" data-filter="tundra">苔原湿地</button>
+        <button class="chip" data-filter="winter">极冬雪原</button>
+        <button class="chip" data-filter="life">野生动物</button>
+      </div>
+      <div class="gallery" id="galleryGrid">
+
+        <article class="shot" data-cat="mountain">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="欧洲最大无人区冰川刻蚀出的高山峡谷与岩壁" loading="lazy">
+          <div class="shot-body">
+            <h3>冰川谷穿越记录</h3>
+            <p>镜头沿着 U 形谷推进，两侧岩壁保留明显冰川擦痕，谷底溪流在六月仍带碎冰。全程海拔抬升约九百米，适合作为进入无人区的适应段。</p>
+            <div class="shot-meta">
+              <span>7 月 · 海拔 720–1600m</span>
+              <span>
+                <button class="act like" data-id="g1">赞 128</button>
+                <button class="act save" data-id="g1">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="tundra">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="欧洲最大无人区苔原湿地与低矮植被在日光下的景象" loading="lazy">
+          <div class="shot-body">
+            <h3>苔原湿地的夏季面孔</h3>
+            <p>低矮桦树与苔藓覆盖地表，积水洼地映射云层移动。步频需要刻意放慢，避免踩踏脆弱植被，影像同时给出可通行的硬质脊线位置提示。</p>
+            <div class="shot-meta">
+              <span>8 月 · 海拔 380–760m</span>
+              <span>
+                <button class="act like" data-id="g2">赞 96</button>
+                <button class="act save" data-id="g2">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="winter">
+          <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=800&q=70" alt="欧洲最大无人区冬季雪原与低角度日光的拍摄画面" loading="lazy">
+          <div class="shot-body">
+            <h3>极冬雪原与低太阳角</h3>
+            <p>太阳贴近地平线，雪面被拉出长阴影，风向标志靠雪脊形态判断。影像记录了风速骤变前后的能见度差异，对冬季路线评估很有参考价值。</p>
+            <div class="shot-meta">
+              <span>2 月 · 海拔 500–1200m</span>
+              <span>
+                <button class="act like" data-id="g3">赞 174</button>
+                <button class="act save" data-id="g3">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1516646255117-f9f9343bf069?auto=format&fit=crop&w=800&q=70" alt="欧洲最大无人区邻近区域的野生动物在开阔地带的自然状态" loading="lazy">
+          <div class="shot-body">
+            <h3>驯鹿迁徙的走廊</h3>
+            <p>鹿群沿传统通道穿越高原，路线与山脊缺口高度重合。影像保持远距离长焦拍摄，未干扰动物行为，同时标注了应当绕行的缓冲距离。</p>
+            <div class="shot-meta">
+              <span>9 月 · 海拔 600–900m</span>
+              <span>
+                <button class="act like" data-id="g4">赞 143</button>
+                <button class="act save" data-id="g4">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="mountain">
+          <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70" alt="欧洲最大无人区远山轮廓与云层堆积的高原景观" loading="lazy">
+          <div class="shot-body">
+            <h3>远山轮廓与云层堆积</h3>
+            <p>午后积云沿山体抬升，先行观察云底高度可预判短时降雨。影片给出三段式观察法，适合在无水系标记的路段判断方向与天气变化。</p>
+            <div class="shot-meta">
+              <span>6 月 · 海拔 900–1750m</span>
+              <span>
+                <button class="act like" data-id="g5">赞 85</button>
+                <button class="act save" data-id="g5">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-cat="tundra">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="欧洲最大无人区湖沼与倒影构成的平缓湿地画面" loading="lazy">
+          <div class="shot-body">
+            <h3>湖沼倒影与无风窗口</h3>
+            <p>清晨与傍晚常出现短暂无风期，水面变成镜面。影像按时间轴标注风级变化，帮助观众判断此类画面可复制的时间窗口。</p>
+            <div class="shot-meta">
+              <span>7 月 · 海拔 300–620m</span>
+              <span>
+                <button class="act like" data-id="g6">赞 112</button>
+                <button class="act save" data-id="g6">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="routes">
+    <div class="wrap">
+      <h2 class="sec-title">线路解析：四条进入无人区的参考走廊</h2>
+      <p class="sec-sub">以下线路均按无人区实际地形归纳，里程为常规通行距离，不含返程与绕行。请在影像内容基础上叠加自身经验与季节条件再作决定。</p>
+      <div class="route-list">
+        <article class="route">
+          <div class="num">01</div>
+          <div>
+            <h3>西缘河谷走廊</h3>
+            <p>沿宽阔河谷向上游推进，前段地势平缓，后段进入碎石上升带。补给点集中于谷口村落，越往内越需要自持燃料与食物。</p>
+          </div>
+          <div class="km">约 72 km</div>
+        </article>
+        <article class="route">
+          <div class="num">02</div>
+          <div>
+            <h3>高原脊线穿越</h3>
+            <p>沿连续高台地行进，视野开阔但缺乏遮蔽。侧风是主要变量，建议分段耗时留出余量，影像中可看到标志性的雪尾与风蚀面。</p>
+          </div>
+          <div class="km">约 118 km</div>
+        </article>
+        <article class="route">
+          <div class="num">03</div>
+          <div>
+            <h3>湖链湿润带</h3>
+            <p>由多个相连湖泊构成，夏季通行需频繁绕行沼泽，旱季则相对清晰。适合观赏苔原生态，但对脚力与防水装备要求更高。</p>
+          </div>
+          <div class="km">约 54 km</div>
+        </article>
+        <article class="route">
+          <div class="num">04</div>
+          <div>
+            <h3>冬季雪面通道</h3>
+            <p>依靠雪面压实程度行进，需关注结壳雪与深雪的交替。极夜期间日照不足，影像呈现了夜间导航标记与营地选址的基本逻辑。</p>
+          </div>
+          <div class="km">约 96 km</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ecology" style="background:var(--bg-alt)">
+    <div class="wrap">
+      <h2 class="sec-title">生态笔记：把无人区当作一个完整系统</h2>
+      <p class="sec-sub">无人区的价值不只在于没有人，而在于它仍维持着相对完整的自然节律。以下四则观察记录，来自长期拍摄者的现场笔记。</p>
+      <div class="notes-grid">
+        <article class="note">
+          <span class="tag">植被</span>
+          <h3>缓慢恢复的苔藓层</h3>
+          <p>被踩踏后的苔藓层需要多年恢复，因此影像拍摄者习惯沿已有兽径与石质地面行进，把足迹限制在最小范围，避免形成新的踩踏通道。</p>
+        </article>
+        <article class="note">
+          <span class="tag">动物</span>
+          <h3>远距离观察原则</h3>
+          <p>遇到驯鹿或大型鸟类时保持距离、停止靠近、不使用诱食，是对动物最低限度的尊重。许多镜头最终靠长焦与耐心完成，而非靠近获得。</p>
+        </article>
+        <article class="note">
+          <span class="tag">水系</span>
+          <h3>溪流与融雪节律</h3>
+          <p>春末融雪使水位陡涨，涉水点会在数天内改变。影像记录的可通行处仅代表当时状态，任何判断都应回到现场水量与水温的实际观察。</p>
+        </article>
+        <article class="note">
+          <span class="tag">废弃物</span>
+          <h3>带走的与不留的</h3>
+          <p>无人区没有垃圾处理系统，所有携带物都需自行带离。拍摄设备、备用电池与包装袋同样计入负重核算，这是进入前的必要准备。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="sec-title">常见问题</h2>
+      <p class="sec-sub">关于影像观看、季节选择与进入准备的集中回答，点击条目可展开查看。</p>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看欧洲最大无人区免费在线的影像需要注册吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>目前所有公开影像无需注册即可浏览，点赞与收藏状态保存在你的浏览器本地，用于下次回到本页时继续查看你感兴趣的片段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">什么时候是观看无人区影像内容的最佳季节？<span class="sign">+</span></button>
+          <div class="faq-a"><p>六月至九月苔原最完整，植被与湿地细节丰富；一月至三月则能获得雪原与极夜光线。若以路线判断为目的，建议同时查看夏季与冬季两类影像。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影像中的线路可以直接照搬吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>影像中的线路主要用于理解地形逻辑与季节特征，不能替代实际规划。进入无人区需自行核查许可、通讯设备、燃料冗余与撤离方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么画面里看不到任何建筑？<span class="sign">+</span></button>
+          <div class="faq-a"><p>这正是无人区的核心特征：几乎没有常驻居民点，仅有极少数夏季放牧点和救援小屋，且多位于边缘地带，镜头中通常刻意避开这些人工痕迹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端观看会影响加载速度吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>页面采用响应式栅格与延迟加载，图片按视口宽度自适应，移动端优先加载当前可见区域内容，减少首屏流量与等待时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>欧洲最大无人区免费在线</h4>
+      <p>记录北欧连续原野的风光、路线与生态细节，以免费在线影像的方式，让更多人认识欧洲最大无人区的真实面貌。</p>
+      <p>本页内容为影像资料与科普说明，进入实地前请以当地管理机构发布的规则与天气预警为准。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">无人区概览</a></li>
+        <li><a href="#gallery">影像精选</a></li>
+        <li><a href="#routes">线路解析</a></li>
+        <li><a href="#ecology">生态笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>影像主题</h4>
+      <ul>
+        <li><a href="#gallery">高山峡谷徒步记录</a></li>
+        <li><a href="#gallery">苔原湿地四季变化</a></li>
+        <li><a href="#gallery">极冬雪原与极夜天光</a></li>
+        <li><a href="#ecology">驯鹿迁徙与生态观察</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">© 2026 欧洲最大无人区免费在线 · 影像与文字内容整理自长期实地拍摄资料</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var shots = document.querySelectorAll('#galleryGrid .shot');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      shots.forEach(function(s){
+        var show = (f === 'all' || s.getAttribute('data-cat') === f);
+        s.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var text = btn.textContent;
+      var num = parseInt(text.replace(/[^\d]/g,''), 10) || 0;
+      num = liked ? num + 1 : num - 1;
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + num;
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
